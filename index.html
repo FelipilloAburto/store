@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Felipillo Store</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1> FELIPILLO STORE </h1>
+
+
+</header>
+
+<section class="buscador">
+
+<input
+type="text"
+id="buscar"
+placeholder="Buscar Funko..."
+onkeyup="buscarProducto()">
+
+</section>
+
+<div id="productos" class="contenedor">
+
+</div>
+
+<hr>
+
+<h2>
+
+🛒 Carrito
+(<span id="cantidad">0</span>)
+
+</h2>
+
+<ul id="listaCarrito"></ul>
+
+<h2>Total: S/. <span id="total">0</span></h2>
+
+<button class="btn-wsp" onclick="comprar()">
+    Comprar por WhatsApp
+</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

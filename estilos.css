@@ -1,0 +1,173 @@
+body{
+
+font-family:Arial;
+
+margin:0;
+
+background:#f2f2f2;
+
+}
+
+header{
+
+background:#4682B4;
+
+padding:20px;
+
+color:white;
+
+text-align:center;
+
+}
+
+nav a{
+
+color:white;
+
+margin:15px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+.buscador{
+
+text-align:center;
+
+margin:20px;
+
+}
+
+input{
+
+width:300px;
+
+padding:10px;
+
+font-size:16px;
+
+}
+
+.contenedor{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:20px;
+
+padding:20px;
+
+}
+
+.producto{
+
+width:220px;
+
+background:white;
+
+border-radius:10px;
+
+padding:15px;
+
+text-align:center;
+
+box-shadow:0 0 10px gray;
+
+}
+
+.producto img{
+
+width:170px;
+
+height:170px;
+
+object-fit:cover;
+
+}
+
+button{
+
+background:#4682B4;
+
+color:white;
+
+border:none;
+
+padding:13px;
+
+cursor:pointer;
+
+border-radius:5px;
+
+
+}
+
+button:hover{
+
+background:#4682B4;
+
+}
+
+ul{
+
+list-style:none;
+
+font-size:18px;
+
+}
+
+#listaCarrito{
+
+    width: 400px;
+    margin: 20px auto;
+    padding: 0;
+    list-style: none;
+
+}
+
+#listaCarrito li{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+    margin: 10px 0;
+    padding: 12px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    
+
+}
+
+h2{
+
+    text-align: center;
+
+}
+
+button{
+
+    cursor: pointer;
+    
+}
+
+.btn-wsp{
+    display: block;
+    margin: 20px auto;
+    background: #4682B4;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
